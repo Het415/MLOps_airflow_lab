@@ -1,0 +1,3 @@
+# The image only needs the extra requirements; dags, data and results are mounted at runtime
+*
+!requirements-airflow.txt

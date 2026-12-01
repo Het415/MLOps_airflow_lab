@@ -1,0 +1,131 @@
+{
+  "data": {
+    "history_sessions": 7605,
+    "new_sessions": 4725,
+    "history_months": "Feb to Oct",
+    "new_months": "Nov and Dec"
+  },
+  "k_selection": {
+    "rule": "elbow",
+    "table": [
+      {
+        "k": 2,
+        "sse": 47971.44,
+        "silhouette": 0.2923
+      },
+      {
+        "k": 3,
+        "sse": 33836.41,
+        "silhouette": 0.398
+      },
+      {
+        "k": 4,
+        "sse": 24299.46,
+        "silhouette": 0.3645
+      },
+      {
+        "k": 5,
+        "sse": 20382.71,
+        "silhouette": 0.3751
+      },
+      {
+        "k": 6,
+        "sse": 17986.49,
+        "silhouette": 0.3358
+      },
+      {
+        "k": 7,
+        "sse": 16407.67,
+        "silhouette": 0.329
+      },
+      {
+        "k": 8,
+        "sse": 15054.09,
+        "silhouette": 0.3076
+      },
+      {
+        "k": 9,
+        "sse": 13858.53,
+        "silhouette": 0.3165
+      },
+      {
+        "k": 10,
+        "sse": 12836.34,
+        "silhouette": 0.3114
+      }
+    ],
+    "elbow_k": 4,
+    "chosen_k": 4,
+    "best_silhouette_k": 3
+  },
+  "final_model": {
+    "k": 4,
+    "sse": 24299.46
+  },
+  "segments": [
+    {
+      "segment": 0,
+      "history_sessions": 595,
+      "history_share": 0.0782,
+      "new_sessions": 289,
+      "new_share": 0.0612,
+      "mean_admin_pages": 0.04,
+      "mean_info_pages": 0.01,
+      "median_product_pages": 1.0,
+      "median_product_minutes": 0.0,
+      "mean_bounce_rate": 0.1785,
+      "mean_page_value": 0.0,
+      "history_purchase_rate": 0.0034,
+      "new_purchase_rate": 0.0069
+    },
+    {
+      "segment": 1,
+      "history_sessions": 1281,
+      "history_share": 0.1684,
+      "new_sessions": 960,
+      "new_share": 0.2032,
+      "mean_admin_pages": 5.04,
+      "mean_info_pages": 2.45,
+      "median_product_pages": 35.0,
+      "median_product_minutes": 22.89,
+      "mean_bounce_rate": 0.0076,
+      "mean_page_value": 8.36,
+      "history_purchase_rate": 0.1967,
+      "new_purchase_rate": 0.3042
+    },
+    {
+      "segment": 2,
+      "history_sessions": 3111,
+      "history_share": 0.4091,
+      "new_sessions": 1886,
+      "new_share": 0.3992,
+      "mean_admin_pages": 0.09,
+      "mean_info_pages": 0.05,
+      "median_product_pages": 11.0,
+      "median_product_minutes": 5.38,
+      "mean_bounce_rate": 0.0152,
+      "mean_page_value": 3.07,
+      "history_purchase_rate": 0.0759,
+      "new_purchase_rate": 0.1347
+    },
+    {
+      "segment": 3,
+      "history_sessions": 2618,
+      "history_share": 0.3442,
+      "new_sessions": 1590,
+      "new_share": 0.3365,
+      "mean_admin_pages": 3.87,
+      "mean_info_pages": 0.04,
+      "median_product_pages": 22.0,
+      "median_product_minutes": 11.82,
+      "mean_bounce_rate": 0.0069,
+      "mean_page_value": 7.32,
+      "history_purchase_rate": 0.1688,
+      "new_purchase_rate": 0.2692
+    }
+  ],
+  "overall": {
+    "history_purchase_rate": 0.1226,
+    "new_purchase_rate": 0.2066
+  }
+}

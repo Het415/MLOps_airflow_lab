@@ -1,0 +1,5 @@
+segment,history_sessions,history_share,new_sessions,new_share,mean_admin_pages,mean_info_pages,median_product_pages,median_product_minutes,mean_bounce_rate,mean_page_value,history_purchase_rate,new_purchase_rate
+0,595,0.0782,289,0.0612,0.04,0.01,1.0,0.0,0.1785,0.0,0.0034,0.0069
+1,1281,0.1684,960,0.2032,5.04,2.45,35.0,22.89,0.0076,8.36,0.1967,0.3042
+2,3111,0.4091,1886,0.3992,0.09,0.05,11.0,5.38,0.0152,3.07,0.0759,0.1347
+3,2618,0.3442,1590,0.3365,3.87,0.04,22.0,11.82,0.0069,7.32,0.1688,0.2692
